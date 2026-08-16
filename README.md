@@ -4,6 +4,16 @@ A machine learning application that classifies text messages as **Spam** or **Ha
 
 The trained machine learning pipeline is integrated into a **Streamlit web application**, allowing users to enter a message and receive a real-time prediction with the probability of Spam and Ham.
 
+## 🎥 Demo Video
+
+[▶ Watch the Demo](https://github.com/user-attachments/assets/d8627969-7085-43ce-bcfd-507d8a725bfe)
+
+## 🌐 Live Demo
+
+🔗 **Try the Application Here:**
+
+https://syntecxapp-spam-detector.streamlit.app/
+
 ## 🚀 Project Overview
 
 Spam messages are unwanted messages that may contain advertisements, scams, fraudulent offers, or other unsolicited content.
